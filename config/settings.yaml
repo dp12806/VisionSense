@@ -1,0 +1,68 @@
+app:
+  name: VisionSense
+  version: 1.0.0
+  description: AI-Powered Hand Gesture Recognition Platform
+camera:
+  default_index: 0
+  width: 640
+  height: 480
+  fps: 30
+hand_detection:
+  max_num_hands: 2
+  min_detection_confidence: 0.5
+  min_tracking_confidence: 0.5
+  model_complexity: 1
+recognition:
+  confidence_threshold: 0.6
+  stability_frames: 8
+  duplicate_suppression_time: 2.0
+  sequence_length: 30
+  unknown_gesture_label: Unknown
+  segment_end_gap: 0.6
+  segment_max_seconds: 5.0
+speech:
+  engine: sapi5
+  rate: 150
+  volume: 0.9
+  voice_id: ''
+storage:
+  database_path: data/visionsense.db
+  log_directory: logs
+  models_directory: models
+  reports_directory: reports
+training:
+  static:
+    test_size: 0.2
+    validation_size: 0.1
+    random_state: 42
+    n_estimators: 200
+    svm_kernel: rbf
+    mlp_hidden_layers:
+    - 128
+    - 64
+    mlp_max_iter: 500
+  dynamic:
+    epochs: 100
+    batch_size: 32
+    learning_rate: 0.001
+    hidden_size: 128
+    num_layers: 2
+    dropout: 0.3
+    patience: 15
+ui:
+  theme:
+    background: '#F7F8FA'
+    primary: '#635BDB'
+    secondary: '#E9E7FF'
+    text: '#202124'
+    text_secondary: '#5F6368'
+    success: '#249B70'
+    warning: '#E8A33A'
+    error: '#D94F55'
+    card: '#FFFFFF'
+    sidebar: '#2D2B55'
+    sidebar_text: '#FFFFFF'
+    border: '#E0E0E0'
+  window:
+    min_width: 1200
+    min_height: 800

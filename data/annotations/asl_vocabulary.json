@@ -1,0 +1,290 @@
+[
+  {
+    "name": "0",
+    "type": "static",
+    "category": "digit",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "1",
+    "type": "static",
+    "category": "digit",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "2",
+    "type": "static",
+    "category": "digit",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "3",
+    "type": "static",
+    "category": "digit",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "4",
+    "type": "static",
+    "category": "digit",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "5",
+    "type": "static",
+    "category": "digit",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "6",
+    "type": "static",
+    "category": "digit",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "7",
+    "type": "static",
+    "category": "digit",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "8",
+    "type": "static",
+    "category": "digit",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "9",
+    "type": "static",
+    "category": "digit",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "A",
+    "type": "static",
+    "category": "letter",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "B",
+    "type": "static",
+    "category": "letter",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "C",
+    "type": "static",
+    "category": "letter",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "D",
+    "type": "static",
+    "category": "letter",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "E",
+    "type": "static",
+    "category": "letter",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "F",
+    "type": "static",
+    "category": "letter",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "G",
+    "type": "static",
+    "category": "letter",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "H",
+    "type": "static",
+    "category": "letter",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 0.984
+  },
+  {
+    "name": "I",
+    "type": "static",
+    "category": "letter",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "J",
+    "type": "static",
+    "category": "letter",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "K",
+    "type": "static",
+    "category": "letter",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "L",
+    "type": "static",
+    "category": "letter",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "M",
+    "type": "static",
+    "category": "letter",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "N",
+    "type": "static",
+    "category": "letter",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "O",
+    "type": "static",
+    "category": "letter",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "P",
+    "type": "static",
+    "category": "letter",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "Q",
+    "type": "static",
+    "category": "letter",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "R",
+    "type": "static",
+    "category": "letter",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "S",
+    "type": "static",
+    "category": "letter",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "T",
+    "type": "static",
+    "category": "letter",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "U",
+    "type": "static",
+    "category": "letter",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "V",
+    "type": "static",
+    "category": "letter",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "W",
+    "type": "static",
+    "category": "letter",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "X",
+    "type": "static",
+    "category": "letter",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "Y",
+    "type": "static",
+    "category": "letter",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  },
+  {
+    "name": "Z",
+    "type": "static",
+    "category": "letter",
+    "language": "American Sign Language",
+    "dataset": "ASL-HG (CC BY 4.0)",
+    "hand_detected_rate": 1.0
+  }
+]

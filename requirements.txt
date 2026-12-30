@@ -1,0 +1,34 @@
+# VisionSense - sign language detector. Python 3.12.
+# Versions below are the ones the project was built and tested with (lower bound = tested version).
+
+# Window
+PySide6>=6.12,<7
+
+# Camera + hand tracking
+opencv-python>=5.0,<6
+mediapipe>=1.2,<2
+
+# Numbers, data, reports
+numpy>=2.5,<3
+pandas>=3.1,<4
+scipy>=1.18,<2
+matplotlib>=3.11,<4
+Pillow>=13.0,<14
+
+# Models
+scikit-learn>=1.9,<2
+joblib>=1.6,<2
+torch>=2.15,<3
+
+# Speech (works offline)
+pyttsx3>=2.99,<3
+
+# Settings + logging
+PyYAML>=6.0,<7
+colorlog>=6.12,<7
+
+# Tests
+pytest>=9.2,<10
+
+# Optional: only to rebuild the PowerPoint file
+# python-pptx>=1.0

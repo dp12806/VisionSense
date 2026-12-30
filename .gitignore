@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data (large files)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Models (binary files)
+models/static/*.pkl
+models/static/*.joblib
+models/dynamic/*.pt
+models/dynamic/*.pth
+models/controller/*.pkl
+models/controller/*.joblib
+
+# MediaPipe model files
+*.task
+
+# Logs
+logs/*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+*.db
+*.sqlite3
+
+# Reports (generated)
+reports/**/*.png
+reports/**/*.json
+

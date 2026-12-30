@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Namaste",
+    "meaning": "Namaste / gratitude",
+    "description": "Press both palms together in front of your chest and hold for a moment."
+  },
+  {
+    "name": "Hug",
+    "meaning": "Hug",
+    "description": "Cross both arms over your chest as if hugging yourself and hold."
+  },
+  {
+    "name": "Thumbs up",
+    "meaning": "Thumbs up / good job",
+    "description": "Make a fist with one hand and raise the thumb. Hold it up."
+  },
+  {
+    "name": "Good luck",
+    "meaning": "Good luck",
+    "description": "Cross your index and middle fingers and hold the hand up."
+  },
+  {
+    "name": "Okay",
+    "meaning": "Okay / all good",
+    "description": "Touch thumb and index fingertip to make a circle, other three fingers up. Hold it facing the camera."
+  }
+]
