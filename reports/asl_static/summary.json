@@ -1,0 +1,138 @@
+{
+  "status": "trained",
+  "generated_at": "2026-10-31T23:03:17",
+  "selected": {
+    "name": "mlp",
+    "criterion": "highest validation macro-F1"
+  },
+  "comparison": {
+    "random_forest": {
+      "val_macro_f1": 0.7583513725528369,
+      "test_accuracy": 0.8148611111111111,
+      "test_macro_f1": 0.808290076581219,
+      "latency_ms": 45.076137996511534
+    },
+    "svm": {
+      "val_macro_f1": 0.7711447657524686,
+      "test_accuracy": 0.8750694444444445,
+      "test_macro_f1": 0.8691198320162982,
+      "latency_ms": 0.9975649986881763
+    },
+    "mlp": {
+      "val_macro_f1": 0.8140341658797845,
+      "test_accuracy": 0.8788888888888889,
+      "test_macro_f1": 0.8716649117267813,
+      "latency_ms": 0.641022005584091
+    }
+  },
+  "classes": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z"
+  ],
+  "dataset": {
+    "dataset": "ASL-HG (Pranto et al., Mendeley Data, doi 10.17632/j4y5w2c8w9.1, CC BY 4.0)",
+    "split": "signer-independent",
+    "signers": {
+      "train": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "validation": [
+        8
+      ],
+      "test": [
+        9,
+        10
+      ]
+    },
+    "classes": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V",
+      "W",
+      "X",
+      "Y",
+      "Z"
+    ],
+    "feature_dim": 170,
+    "samples": {
+      "train": 54263,
+      "validation": 7167,
+      "test": 14400
+    },
+    "mirrored_copies_included": true,
+    "own_recorded_frames_in_train": 3868,
+    "built_at": "2026-10-31T22:58:26"
+  },
+  "notes": [
+    "Signer-independent: test photos come from volunteers never seen in training. Studio-style photos from 10 people in one country - a different webcam, background or lighting will score lower. MediaPipe detection accuracy is not included. J and Z are motion letters and are classified from a single frame. The user's own recorded frames are in the training split only."
+  ]
+}
